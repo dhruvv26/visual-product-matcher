@@ -1,0 +1,53 @@
+
+[
+  {
+    "id": "prod001",
+    "name": "Stylish Running Shoe",
+    "category": "Footwear",
+    "imageUrl": "/images/products/shoe1.jpg",
+    "description": "Lightweight and breathable running shoe with advanced cushioning.",
+    "price": 120.00,
+    "features": ["breathable", "cushioned", "athletic"],
+    "embedding": []
+  },
+  {
+    "id": "prod002",
+    "name": "Elegant Casual Watch",
+    "category": "Accessories",
+    "imageUrl": "/images/products/watch1.jpg",
+    "description": "Minimalist design with a durable leather strap, perfect for everyday wear.",
+    "price": 85.00,
+    "features": ["minimalist", "leather", "timepiece"],
+    "embedding": []
+  },
+  {
+    "id": "prod003",
+    "name": "Modern Backpack",
+    "category": "Bags",
+    "imageUrl": "/images/products/backpack1.jpg",
+    "description": "Spacious and water-resistant backpack for tech and travel.",
+    "price": 70.00,
+    "features": ["water-resistant", "spacious", "tech-friendly"],
+    "embedding": []
+  },
+  {
+    "id": "prod004",
+    "name": "Classic Denim Jacket",
+    "category": "Apparel",
+    "imageUrl": "/images/products/jacket1.jpg",
+    "description": "Timeless denim jacket with a comfortable fit and vintage wash.",
+    "price": 95.00,
+    "features": ["denim", "classic", "vintage"],
+    "embedding": []
+  },
+  {
+    "id": "prod005",
+    "name": "Wireless Noise-Cancelling Headphones",
+    "category": "Electronics",
+    "imageUrl": "/images/products/headphones1.jpg",
+    "description": "Immersive sound experience with active noise cancellation and long battery life.",
+    "price": 199.00,
+    "features": ["wireless", "noise-cancelling", "audio"],
+    "embedding": []
+  }
+]
