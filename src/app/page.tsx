@@ -111,9 +111,11 @@ export default function Home() {
             setTopCategory(mainCategory);
         }
 
-    } catch (err: any) {
+    } catch (err: unknown) { // FIX: Changed 'any' to 'unknown'
         console.error("Search failed:", err);
-        setError(`Search failed: ${err.message || "An unknown error occurred."}`);
+        // Safely access the message property
+        const errorMessage = (err instanceof Error) ? err.message : "An unknown error occurred.";
+        setError(`Search failed: ${errorMessage}`);
     } finally {
         setIsLoading(false);
     }
