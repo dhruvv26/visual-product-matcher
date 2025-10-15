@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Visual Product Matcher: Technical Assessment Project
 
-## Getting Started
+## 🚀 Live Application
 
-First, run the development server:
+**URL:** [INSERT YOUR VERCEl DEPLOYMENT URL HERE]
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Overview
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This project is a web application built for the Software Engineer Technical Assessment at [Company Name]. It allows users to find visually similar products from a large catalog based on an uploaded image or URL. The solution is built with a modern, high-performance web stack and leverages vector similarity techniques for the core matching logic.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 💻 Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* **Frontend:** Next.js (React)
+* **Styling:** Tailwind CSS (for quick, mobile-responsive design)
+* **Backend/API:** Next.js API Routes (Serverless)
+* **Core Logic (AI/ML):** Image Embedding and **Cosine Similarity** (via `compute-cosine-similarity` library)
+* **Database:** Local JSON File (2,906 products)
 
-## Learn More
+## 🧠 Approach to Visual Similarity
 
-To learn more about Next.js, take a look at the following resources:
+To deliver a working, robust solution within the time constraint, a vector-based similarity search was implemented instead of training a model.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1.  **Pre-computation:** The entire product catalog (2,906 items) was assigned **512-dimensional feature vectors (embeddings)** in a pre-processing step.
+2.  **Search Process:** When a user uploads an image, the API simulates the generation of a **query vector** for that image.
+3.  **Matching:** The API calculates the mathematical **Cosine Similarity** between the query vector and every product vector in the database.
+4.  **Hybrid Filtering:** The UI includes two mandatory filters for optimal UX:
+    * **Similarity Score Filter:** Allows the user to set a minimum match threshold (required feature).
+    * **Category Filter:** Automatically detects the primary category of the top-matched product and allows the user to filter results by category (e.g., *only* show "Apparel" results) to refine the visual search.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🛠️ Local Installation and Run
 
-## Deploy on Vercel
+1.  Clone the repository:
+    ```bash
+    git clone [YOUR GITHUB REPO URL]
+    cd product-matcher-app
+    ```
+2.  Install dependencies:
+    ```bash
+    npm install
+    ```
+3.  Run the application:
+    ```bash
+    npm run dev
+    ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
